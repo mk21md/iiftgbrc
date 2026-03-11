@@ -129,11 +129,10 @@ function renderTracks() {
   var grid = document.getElementById('tracksGrid');
   if (!grid) return;
   trackDetails.forEach(function (track) {
-    var btn = document.createElement('button');
-    btn.className = 'track-btn';
-    btn.innerHTML = '<h3>TRACK ' + track.num + '</h3><h4>' + track.title + '</h4><p>Click to view details →</p>';
-    btn.addEventListener('click', function () { openTrackModal(track.num); });
-    grid.appendChild(btn);
+    var card = document.createElement('div');
+    card.className = 'track-card';
+    card.innerHTML = '<div class="track-card-header"><span class="track-card-num">Track ' + track.num + '</span><h3 class="track-card-title">' + track.title + '</h3></div><div class="track-card-footer"><button class="track-card-link" onclick="openTrackModal(' + track.num + ')">View Subthemes <span>+</span></button></div>';
+    grid.appendChild(card);
   });
 }
 
