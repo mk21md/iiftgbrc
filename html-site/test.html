@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Navigation - GBRC 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #0a1e7d;
+        }
+        .test-box h2 {
+            color: #ff6b35;
+            margin-bottom: 15px;
+        }
+        a {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background: #0a1e7d;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        a:hover {
+            background: #ff6b35;
+        }
+        .info {
+            background: #fff7ed;
+            padding: 15px;
+            border-left: 4px solid #ff6b35;
+            margin: 15px 0;
+        }
+        .success {
+            background: #f0fdf4;
+            border-left-color: #22c55e;
+        }
+        code {
+            background: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Navigation Test Page</h1>
+    
+    <div class="test-box">
+        <h2>Test the Links:</h2>
+        <a href="index.html">🏠 Go to Homepage (Blue Background)</a>
+        <a href="form.html">📄 Go to Form Page (Orange Background)</a>
+    </div>
+
+    <div class="test-box">
+        <h2>✅ What You Should See:</h2>
+        
+        <div class="info success">
+            <strong>index.html (Homepage):</strong>
+            <ul>
+                <li>Blue gradient background with splash screen</li>
+                <li>Shows "Global Business Research Conference"</li>
+                <li>Has conference information and dates</li>
+                <li>Button says "Submit Your Paper"</li>
+            </ul>
+        </div>
+
+        <div class="info success">
+            <strong>form.html (Submission Page):</strong>
+            <ul>
+                <li><strong>🟠 ORANGE gradient background (NO splash screen)</strong></li>
+                <li>Shows "🎯 PAPER SUBMISSION & REGISTRATION PAGE"</li>
+                <li>Has "⬅️ BACK TO HOME" button at top</li>
+                <li>Shows registration fees and timelines</li>
+                <li>Has three buttons: Paper, Poster, Colloquium</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="test-box">
+        <h2>🔍 How to Verify It's Working:</h2>
+        
+        <div class="info">
+            <strong>Step 1:</strong> Click "Go to Homepage" above
+            <br>→ You should see: <code>BLUE background</code> + Splash screen
+        </div>
+
+        <div class="info">
+            <strong>Step 2:</strong> On homepage, click "Submit Your Paper"
+            <br>→ You should go to: <code>form.html</code>
+        </div>
+
+        <div class="info">
+            <strong>Step 3:</strong> On form page, look for:
+            <br>→ <code>ORANGE background</code> (completely different from homepage)
+            <br>→ Text that says "PAPER SUBMISSION & REGISTRATION PAGE"
+            <br>→ "⬅️ BACK TO HOME" button
+        </div>
+
+        <div class="info">
+            <strong>Step 4:</strong> Click "⬅️ BACK TO HOME"
+            <br>→ Should return to homepage with blue background
+        </div>
+    </div>
+
+    <div class="test-box">
+        <h2>❌ Troubleshooting:</h2>
+        
+        <div class="info">
+            <strong>If you see the same page twice:</strong>
+            <ol>
+                <li>Clear your browser cache: <code>Ctrl+Shift+Delete</code> (Windows) or <code>Cmd+Shift+Delete</code> (Mac)</li>
+                <li>Hard refresh: <code>Ctrl+Shift+R</code> (Windows) or <code>Cmd+Shift+R</code> (Mac)</li>
+                <li>Try opening in Private/Incognito mode</li>
+                <li>Make sure both <code>index.html</code> and <code>form.html</code> are in the same folder</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="test-box">
+        <h2>📊 Quick Visual Check:</h2>
+        <table style="width:100%; border-collapse: collapse;">
+            <tr style="background:#0a1e7d; color:white;">
+                <th style="padding:15px; text-align:left;">Feature</th>
+                <th style="padding:15px; text-align:left;">index.html</th>
+                <th style="padding:15px; text-align:left;">form.html</th>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;"><strong>Background</strong></td>
+                <td style="padding:10px; border:1px solid #ddd; background:#0a1e7d; color:white;">🔵 Blue</td>
+                <td style="padding:10px; border:1px solid #ddd; background:#ff6b35; color:white;">🟠 Orange</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;"><strong>Splash Screen</strong></td>
+                <td style="padding:10px; border:1px solid #ddd;">✅ Yes (2 sec)</td>
+                <td style="padding:10px; border:1px solid #ddd;">❌ No</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;"><strong>Main Heading</strong></td>
+                <td style="padding:10px; border:1px solid #ddd;">Global Business Research Conference</td>
+                <td style="padding:10px; border:1px solid #ddd;">📄 Paper Submission & Registration</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;"><strong>Top Button</strong></td>
+                <td style="padding:10px; border:1px solid #ddd;">N/A</td>
+                <td style="padding:10px; border:1px solid #ddd;">⬅️ BACK TO HOME</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="test-box" style="background: #f0fdf4; border: 3px solid #22c55e;">
+        <h2 style="color: #22c55e;">✅ Success Criteria:</h2>
+        <p style="font-size: 18px;">
+            <strong>If you can clearly see:</strong>
+        </p>
+        <ul style="font-size: 16px; line-height: 2;">
+            <li>✅ Homepage has <strong>BLUE</strong> background</li>
+            <li>✅ Form page has <strong>ORANGE</strong> background</li>
+            <li>✅ They look completely different</li>
+            <li>✅ Links work in both directions</li>
+        </ul>
+        <p style="font-size: 18px; margin-top: 20px;">
+            <strong style="color: #22c55e;">→ Your website is working perfectly! 🎉</strong>
+        </p>
+    </div>
+</body>
+</html>
