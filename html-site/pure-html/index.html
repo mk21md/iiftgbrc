@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GBRC 2026 - Global Business Research Conference | IIFT Delhi</title>
+  <link rel="icon" type="image/png" href="assets/3aa0fbd607337e3d8be0ef884875c3a6bece0432.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Splash Screen -->
+  <div id="splash" class="splash-screen">
+    <div class="splash-content">
+      <div class="splash-logo-container">
+        <div class="splash-circle"><span>GBRC</span></div>
+        <div class="splash-ping"></div>
+      </div>
+      <div class="splash-info">
+        <h1 class="splash-title">GBRC 2026</h1>
+        <div class="splash-subtitle-row">
+          <div class="splash-line"></div>
+          <p class="splash-subtitle">Global Business Research Conference</p>
+          <div class="splash-line"></div>
+        </div>
+        <p class="splash-tagline">Managing Business Amidst Worldwide Turbulence</p>
+      </div>
+      <div class="splash-dots">
+        <div class="dot" style="animation-delay:0s"></div>
+        <div class="dot" style="animation-delay:0.2s"></div>
+        <div class="dot" style="animation-delay:0.4s"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-wrapper">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" onclick="scrollToSection('home')">HOME</button>
+        <button class="nav-btn" onclick="scrollToSection('about')">ABOUT THE CONFERENCE</button>
+        <button class="nav-btn" onclick="scrollToSection('highlights')">KEY HIGHLIGHTS</button>
+        <button class="nav-btn" onclick="scrollToSection('tracks')">CONFERENCE TRACKS</button>
+        <button class="nav-btn" onclick="scrollToSection('dates')">IMPORTANT DATES</button>
+        <button class="nav-btn" onclick="scrollToSection('submission')">PAPER SUBMISSION GUIDELINES</button>
+        <button class="nav-btn" onclick="scrollToSection('publication')">PUBLICATION OPPORTUNITIES</button>
+        <button class="nav-btn" onclick="scrollToSection('registration')">REGISTRATION</button>
+        <button class="nav-btn" onclick="scrollToSection('team')">CONFERENCE TEAM</button>
+        <button class="nav-btn" onclick="scrollToSection('contact')">CONTACT US</button>
+        <a class="nav-btn nav-link" href="sponsorship.html">SPONSORSHIP</a>
+      </nav>
+    </aside>
+
+    <!-- Mobile Menu Button -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()">
+      <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="closeIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="mobile-nav">
+        <button class="nav-btn" onclick="scrollToSection('home')">HOME</button>
+        <button class="nav-btn" onclick="scrollToSection('about')">ABOUT THE CONFERENCE</button>
+        <button class="nav-btn" onclick="scrollToSection('highlights')">KEY HIGHLIGHTS</button>
+        <button class="nav-btn" onclick="scrollToSection('tracks')">CONFERENCE TRACKS</button>
+        <button class="nav-btn" onclick="scrollToSection('dates')">IMPORTANT DATES</button>
+        <button class="nav-btn" onclick="scrollToSection('submission')">PAPER SUBMISSION GUIDELINES</button>
+        <button class="nav-btn" onclick="scrollToSection('publication')">PUBLICATION OPPORTUNITIES</button>
+        <button class="nav-btn" onclick="scrollToSection('registration')">REGISTRATION</button>
+        <button class="nav-btn" onclick="scrollToSection('team')">CONFERENCE TEAM</button>
+        <button class="nav-btn" onclick="scrollToSection('contact')">CONTACT US</button>
+        <a class="nav-btn nav-link" href="sponsorship.html">SPONSORSHIP</a>
+      </nav>
+    </div>
+
+    <!-- Floating Action Button -->
+    <a href="https://www.gbrc.online" class="fab" title="Submit Your Paper">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      <span class="fab-text">Submit Paper</span>
+    </a>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="hero-header-wrapper">
+          <div class="hero-header">
+            <div class="header-logos">
+              <div class="logo-wrap"><img src="assets/36de009b770ebe6cd76cebdc9ad152119fb3bf72.png" alt="IIFT Logo" class="logo-iift" /></div>
+              <div class="logo-wrap"><div class="logo-circle"><img src="assets/3aa0fbd607337e3d8be0ef884875c3a6bece0432.png" alt="GBRC 2026 Logo" class="logo-gbrc" /></div></div>
+              <div class="header-text">
+                <div class="header-title-text">Indian Institute of Foreign Trade, Delhi</div>
+                <div class="header-subtitle-text">Global Business Research Conference 2026</div>
+              </div>
+            </div>
+            <div class="header-badges">
+              <div class="badge-naac">NAAC</div>
+              <div class="badge-aplus">A+</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel -->
+        <div class="carousel-wrapper">
+          <div class="carousel" id="heroCarousel">
+            <img src="assets/23d41c3f2dba489f29f8cfa5b4d21a3d0de8cc1a.png" alt="Pre-Conference Workshop" class="carousel-img active" />
+            <img src="assets/742350c429a30999badfe90dd5144fa81f2f5ee2.png" alt="Pre-Conference Workshop" class="carousel-img" />
+            <img src="assets/e1d7110549cdd04eadb3e01c3349bc3f100976c0.png" alt="Inaugural Address" class="carousel-img" />
+            <img src="assets/c81386a9eedf0ae970287c0e7a7a2ea723b1cffa.png" alt="Keynote Address" class="carousel-img" />
+            <img src="assets/836f1f4757b24ab7ed0ddc732e5caed8f6c97f1e.png" alt="Plenary Session" class="carousel-img" />
+            <img src="assets/a9ecf3b430c445bcd2c7570744aabdda4d219cda.png" alt="Valedictory Session" class="carousel-img" />
+          </div>
+          <button class="carousel-btn prev" onclick="prevImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="carousel-btn next" onclick="nextImage()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="carousel-indicators" id="carouselIndicators"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <h1 class="hero-title">Global Business Research Conference<span class="hero-title-sub">(GBRC 2026)</span></h1>
+          <div class="hero-theme">
+            <h2>Conference Theme</h2>
+            <p class="hero-theme-text">"Managing Business Amidst Worldwide Turbulence"</p>
+            <p class="hero-date">6th - 8th May, 2026</p>
+            <div class="hero-buttons">
+              <a href="https://www.gbrc.online" class="btn btn-orange"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Submit Your Paper</a>
+              <a href="https://www.gbrc.online" class="btn btn-white">Register Now</a>
+              <a href="sponsorship.html" class="btn btn-orange-gradient">Sponsorship</a>
+            </div>
+          </div>
+          <div class="partners-grid">
+            <div><h3 class="partner-title">Knowledge Partners</h3><div class="partner-box"><p>TBA</p></div></div>
+            <div><h3 class="partner-title">Academic Partner</h3><div class="partner-box"><p>TBA</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section section-gray about-section">
+        <div class="bg-overlay"><img src="assets/aa3a8bef655dc5bf0398b3db491177163a6f57ff.png" alt="IIFT Building" /></div>
+        <div class="container relative">
+          <h2 class="section-title">ABOUT THE CONFERENCE</h2>
+          <div class="card">
+            <p>The IIFT Global Business Research Conference (GBRC) 2026 is a pioneering event designed to provide a platform for faculty members, doctoral scholars, industry practitioners, and policy institutions to present their research in international business, including trade, finance, economics, marketing, and other allied areas.</p>
+            <p>This three-day event provides an opportunity to discuss cutting-edge research addressing global business issues, trends, and challenges.</p>
+            <p>The conference is centred around the theme "Managing Business Amidst Worldwide Turbulence", emphasising risk management, innovation, adaptation, and resilience in the face of global uncertainties.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Highlights -->
+      <section id="highlights" class="section section-white">
+        <div class="container">
+          <h2 class="section-title">KEY HIGHLIGHTS</h2>
+          <div class="highlights-grid" id="highlightsGrid"></div>
+          <p class="highlights-note">*Only full length paper will be considered.</p>
+        </div>
+      </section>
+
+      <!-- Call for Papers -->
+      <section class="section section-gray">
+        <div class="container">
+          <h2 class="section-title">CALL FOR PAPERS</h2>
+          <div class="card">
+            <p class="mb-4">The Conference is open to:</p>
+            <ul class="bullet-list">
+              <li><span class="bullet orange">•</span>Faculty members from academic and research institutions.</li>
+              <li><span class="bullet orange">•</span>Industry practitioners.</li>
+              <li><span class="bullet orange">•</span>Research Scholars.</li>
+            </ul>
+          </div>
+          <div class="note-box mt-6">
+            <h3>Note:</h3>
+            <p>Doctoral Colloquium is open only to scholars who are in advanced stages of their Ph.D. Poster presentation is only open for students who have pursued masters in management or allied areas.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Conference Tracks -->
+      <section id="tracks" class="section section-white">
+        <div class="container">
+          <h2 class="section-title">CONFERENCE TRACKS</h2>
+          <p class="text-center text-gray italic mb-8">Click on any track to view detailed subthemes</p>
+          <div class="tracks-grid" id="tracksGrid"></div>
+          <div class="track-note">
+            <p><strong>NOTE:</strong> The conference invites original research contributions in the field of Global Business and other allied areas matching with the theme of the Conference.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Track Modal -->
+      <div class="modal-overlay" id="trackModal" onclick="closeTrackModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+          <div class="modal-header">
+            <div><h3 id="modalTrackNum"></h3><h4 id="modalTrackTitle"></h4></div>
+            <button class="modal-close" onclick="closeTrackModal()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <h5>Subthemes:</h5>
+            <ul id="modalSubthemes" class="subtheme-list"></ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-navy" onclick="closeTrackModal()">Close</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Important Dates -->
+      <section id="dates" class="section section-gray">
+        <div class="container container-sm">
+          <h2 class="section-title">IMPORTANT DATES</h2>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead><tr><th>Event</th><th>Date</th></tr></thead>
+              <tbody>
+                <tr><td>Paper Submission Opens</td><td class="font-bold">18th February, 2026</td></tr>
+                <tr class="alt"><td>Paper Submission Closes</td><td><span class="font-bold">5th April, 2026</span> <span class="badge-extended">EXTENDED</span></td></tr>
+                <tr><td>Acceptance Notification</td><td><span class="font-bold">15th April, 2026</span> <span class="badge-extended">EXTENDED</span></td></tr>
+                <tr class="alt"><td>Early bird Registration Deadline</td><td><span class="font-bold">25th April, 2026</span> <span class="badge-extended">EXTENDED</span></td></tr>
+                <tr><td>Registration Closes</td><td><span class="font-bold">30th April, 2026</span> <span class="badge-extended">EXTENDED</span></td></tr>
+                <tr class="alt"><td>Notification of Schedule</td><td><span class="font-bold">4th May, 2026</span> <span class="badge-extended">EXTENDED</span></td></tr>
+              </tbody>
+            </table>
+            <div class="table-footer"><p>* All shortlisted papers will undergo a formal peer review process.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paper Submission Guidelines -->
+      <section id="submission" class="section section-white">
+        <div class="container">
+          <h2 class="section-title">PAPER SUBMISSION GUIDELINES</h2>
+
+          <div class="guidelines-card navy-border mb-8">
+            <h3 class="guidelines-heading">PAPER SUBMISSION GUIDELINES</h3>
+            <ol class="guidelines-list">
+              <li><span class="num orange">1)</span>Paper should be no longer than 8,000-9,000 words, inclusive of abstract, references, notes, tables and figures.</li>
+              <li><span class="num orange">2)</span>Abstract of 150-250 words and 3-5 keywords must be provided with the article.</li>
+              <li><span class="num orange">3)</span>Use the international number system for tables and figure spacing.</li>
+              <li><span class="num orange">4)</span>Use British spellings instead of American spellings.</li>
+              <li><span class="num orange">5)</span>Use the international number system (thousands and millions) instead of lakhs and crores.</li>
+              <li><span class="num orange">6)</span>Plagiarism in any form constitutes a serious violation of the most basic principles of scholarly writing and cannot be tolerated.</li>
+              <li><span class="num orange">7)</span>Article should include in-text citations to other publications and an end-of-text reference list as per APA referencing style.</li>
+            </ol>
+          </div>
+
+          <div class="guidelines-card blue-gradient mb-8">
+            <h3 class="guidelines-heading">EXTENDED ABSTRACT SUBMISSION GUIDELINES</h3>
+            <ol class="guidelines-list">
+              <li><span class="num blue">1)</span>The maximum word limit is 2,500 words (inclusive of abstract, tables, references, and figures).</li>
+              <li><span class="num blue">2)</span>The extended abstract should provide a clear outline of the proposed paper and its academic, empirical, and/or policy contribution.</li>
+              <li><span class="num blue">3)</span><div>The extended abstract should be well-structured and include:<ul class="sub-list"><li>• Introduction (context, aims, and objectives)</li><li>• Methodology (approach, data, and tools used)</li><li>• Findings/Expected Contribution (key insights, results, or discussions)</li><li>• Policy/Practical Implications/Recommendations (where relevant)</li></ul></div></li>
+              <li><span class="num blue">4)</span>Use Times New Roman 12pt, double spacing.</li>
+              <li><span class="num blue">5)</span>All references in APA citation style and APA format.</li>
+            </ol>
+          </div>
+
+          <div class="guidelines-card purple-gradient mb-8">
+            <h3 class="guidelines-heading">COLLOQUIUM GUIDELINES</h3>
+            <ol class="guidelines-list">
+              <li><span class="num purple">1)</span>Paper should be no longer than 20 pages, inclusive of abstract, references, tables, and figures.</li>
+              <li><span class="num purple">2)</span>Abstract of 150-200 words with a maximum of 5 keywords.</li>
+              <li><span class="num purple">3)</span>Use Times New Roman font 12 pt. and double spacing.</li>
+              <li><span class="num purple">4)</span>Use British spellings instead of American ones.</li>
+              <li><span class="num purple">5)</span>Clearly state how far your work advances theory, policy, or practice.</li>
+              <li><span class="num purple">6)</span>Use APA style for in-text citations and references.</li>
+              <li><span class="num purple">7)</span>Plagiarism in any form constitutes a serious violation of the most basic principles of scholarly writing and cannot be tolerated.</li>
+            </ol>
+          </div>
+
+          <div class="guidelines-card green-gradient mb-8">
+            <h3 class="guidelines-heading">POSTER PRESENTATION GUIDELINES</h3>
+            <ol class="guidelines-list">
+              <li><span class="num green">1)</span>An extended abstract of 800-1000 words.</li>
+              <li><span class="num green">2)</span>It should consist of title, research problem, brief literature context, methodology, and key findings.</li>
+              <li><span class="num green">3)</span>Use Times New Roman 12 pt, 1.5 spacing</li>
+              <li><span class="num green">4)</span>Follow APA style for in-text citations and references.</li>
+              <li><span class="num green">5)</span>Plagiarism in any form constitutes a serious violation of the most basic principles of scholarly writing and cannot be tolerated.</li>
+              <li><span class="num green">6)</span>Poster making guidelines will be sent with acceptance notification.</li>
+            </ol>
+          </div>
+
+          <div class="text-center">
+            <a href="https://www.gbrc.online" class="btn btn-orange btn-lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Submit Your Paper</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Publication Opportunities -->
+      <section id="publication" class="section section-gray">
+        <div class="container">
+          <h2 class="section-title">PAPER PUBLICATION OPPORTUNITIES</h2>
+          <div class="card">
+            <p class="text-center mb-6">Selected research papers may be considered for publication as per peer review process of journals.</p>
+            <div class="publication-box">
+              <ul class="bullet-list">
+                <li><span class="bullet orange">•</span><strong>IIFT International Business and Management Review Journal</strong></li>
+                <li><span class="bullet orange">•</span><strong>SCOPUS WTO</strong></li>
+                <li><span class="bullet orange">•</span><strong>More to follow...</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration -->
+      <section id="registration" class="section section-white registration-section">
+        <div class="bg-overlay"><img src="assets/b29ac36756af09666055293da2edbeec9e678ce8.png" alt="IIFT Entrance" /></div>
+        <div class="container container-md relative">
+          <h2 class="section-title">REGISTRATION FEE</h2>
+          <p class="text-center italic text-gray mb-8">*Fees does not include accommodation</p>
+          <div class="table-wrapper mb-8">
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Early Bird Fees</th><th>Regular Fees</th></tr></thead>
+              <tbody>
+                <tr><td class="font-bold">Faculty</td><td class="font-bold text-orange">Rs 7000/- + 18% GST</td><td class="font-bold text-navy">Rs 8400/- + 18% GST</td></tr>
+                <tr class="alt"><td class="font-bold">Industry</td><td class="font-bold text-orange">Rs 10,000/- + 18% GST</td><td class="font-bold text-navy">Rs 12,000/- + 18% GST</td></tr>
+                <tr><td class="font-bold">Research Scholar*</td><td class="font-bold text-orange">Rs 5000/- + 18% GST</td><td class="font-bold text-navy">Rs 6,000/- + 18% GST</td></tr>
+                <tr class="alt"><td class="font-bold">International Participants</td><td class="font-bold text-orange">$150/- + 18% GST</td><td class="font-bold text-navy">$180/- + 18% GST</td></tr>
+                <tr><td class="font-bold">Poster Presentation</td><td class="font-bold text-orange">Rs 1500/- + 18% GST</td><td class="font-bold text-navy">Rs 1800/- + 18% GST</td></tr>
+                <tr class="alt"><td class="font-bold">Attendees</td><td class="font-bold text-orange">Rs 3000/- + 18% GST</td><td class="font-bold text-navy">Rs 3600/- + 18% GST</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card orange-border mb-8">
+            <h3 class="text-navy font-bold mb-4">Registration fee Includes:</h3>
+            <ul class="bullet-list">
+              <li><span class="bullet orange">•</span>Registration Kit</li>
+              <li><span class="bullet orange">•</span>Lunch, High-Tea, 1 Gala Dinner</li>
+              <li><span class="bullet orange">•</span>Certificate of Presentation/Attendance</li>
+            </ul>
+          </div>
+          <div class="note-box mb-8">
+            <h3>Note:</h3>
+            <ul class="bullet-list small">
+              <li><span class="bullet orange">•</span>IIFT Delhi does not provide accommodation however we can provide details of hotels and accommodation to the participants.</li>
+              <li><span class="bullet orange">•</span>In case of two/multiple authorship, each presenting author is required to register separately.</li>
+              <li><span class="bullet orange">•</span>No refunds/cancellations shall be initiated post registration in any case.</li>
+            </ul>
+          </div>
+          <div class="text-center"><a href="https://www.gbrc.online" class="btn btn-navy btn-lg">Register Now</a></div>
+        </div>
+      </section>
+
+      <!-- Conference Team -->
+      <section id="team" class="section section-gray">
+        <div class="container">
+          <h2 class="section-title">CONFERENCE TEAM</h2>
+
+          <div class="team-section">
+            <h3 class="team-role-title">Chief Patron</h3>
+            <div class="team-row center">
+              <div class="team-card"><div class="team-photo-rect"><img src="assets/4f7e812bbdbf435f5e62ec5b796f0159bbd1fc61.png" alt="Prof. Rakesh Mohan Joshi" /></div><div class="team-info"><p class="team-name">Prof. Rakesh Mohan Joshi</p><p class="team-designation">Vice Chancellor</p></div></div>
+            </div>
+          </div>
+
+          <div class="team-section">
+            <h3 class="team-role-title">Conference Chair</h3>
+            <div class="team-row center">
+              <div class="team-card"><div class="team-photo-rect"><img src="assets/7480ad4d7cffc49e5279df99fdc9d31516ca4585.png" alt="Prof. Pooja Lakhanpal" /></div><div class="team-info"><p class="team-name">Prof. Pooja Lakhanpal</p><p class="team-designation">Conference Chair</p></div></div>
+            </div>
+          </div>
+
+          <div class="team-section">
+            <h3 class="team-role-title">Convenors</h3>
+            <div class="team-row center">
+              <div class="team-card"><div class="team-photo-rect"><img src="assets/2efe061323ac38c1975fdfc98bd1ab7f95d06d13.png" alt="Dr. Tuheena Mukherjee" /></div><div class="team-info"><p class="team-name">Dr. Tuheena Mukherjee</p><p class="team-designation">Convenor</p></div></div>
+              <div class="team-card"><div class="team-photo-rect"><img src="assets/f04c939b6c237719f088527865931d9b376b78b6.png" alt="Dr. Ginni Chawla" /></div><div class="team-info"><p class="team-name">Dr. Ginni Chawla</p><p class="team-designation">Convenor</p></div></div>
+            </div>
+          </div>
+
+          <div class="team-section">
+            <h3 class="team-role-title">Scholar Team</h3>
+            <div class="scholar-row">
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/c51aa32005753e5cd12944cdcba66b68f20023b4.png" alt="Siddhi Sisodia" /></div><p class="scholar-name">Siddhi Sisodia</p></div>
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/563f4326240bf4cca08fcd54770f588666a27d2f.png" alt="Yukta Anand" /></div><p class="scholar-name">Yukta Anand</p></div>
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/9ee0857159da1c7d06ebd4db23fdb9ef5381d7e5.png" alt="Devanshi Mehra" /></div><p class="scholar-name">Devanshi Mehra</p></div>
+            </div>
+            <div class="scholar-row mt-8">
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/c0e4471d1d1ebe95e0d353fb8bb5dd4851c3a38d.png" alt="Simran Rathi" /></div><p class="scholar-name">Simran Rathi</p></div>
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/a33f6803efbba97bc2234f4e23778a8ff987b208.png" alt="Piyalee Bhattacharya" /></div><p class="scholar-name">Piyalee Bhattacharya</p></div>
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/2befdbd3afd6db15fc381da97726ae08d26d1740.png" alt="Vishal Anand" /></div><p class="scholar-name">Vishal Anand</p></div>
+              <div class="scholar-item"><div class="scholar-photo"><img src="assets/9b84dbae2d15eeb75b35848e582d61a17bb39ac4.png" alt="Palak Yadav" /></div><p class="scholar-name">Palak Yadav</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stay Connected -->
+      <section class="section section-gradient-light">
+        <div class="container">
+          <h2 class="section-title">STAY CONNECTED</h2>
+          <p class="text-center mb-8">Follow us for the latest updates, announcements, and highlights from GBRC 2026</p>
+          <div class="social-grid">
+            <div class="social-card">
+              <div class="social-header"><svg width="24" height="24" viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg><h3>Facebook</h3></div>
+              <div class="social-embed"><iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GmtNZLbWS%2F&tabs=timeline&width=500&height=400&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="100%" height="400" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>
+              <a href="https://www.facebook.com/share/1GmtNZLbWS/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-link facebook">View on Facebook</a>
+            </div>
+            <div class="social-card">
+              <div class="social-header"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><h3>X (Twitter)</h3></div>
+              <div class="social-embed"><div class="social-placeholder"><p>Follow @iift_official for real-time updates!</p></div></div>
+              <a href="https://x.com/iift_official?s=20" target="_blank" rel="noopener noreferrer" class="social-link twitter">View on X (Twitter)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us -->
+      <section id="contact" class="section section-white contact-section">
+        <div class="bg-overlay"><img src="assets/84db24860f5ba88fdb4164c61826b18f2778df9a.png" alt="IIFT Courtyard" /></div>
+        <div class="container container-sm relative">
+          <h2 class="section-title">CONTACT US</h2>
+          <div class="card navy-border">
+            <h3 class="text-navy font-bold mb-4">Research Division</h3>
+            <p class="font-bold">Indian Institute of Foreign Trade (IIFT)</p>
+            <p>New Delhi, India</p>
+            <p>IIFT Bhawan, B-21,</p>
+            <p>Qutab Institutional Area,</p>
+            <p>New Delhi - 110016</p>
+            <div class="contact-details mt-4">
+              <p><strong>Tel:</strong> 011 39147226</p>
+              <p><strong>Mobile:</strong> +91-9818374009, 8126186152</p>
+              <p><strong>Email:</strong> gbrc@iift.edu</p>
+            </div>
+            <div class="mt-6">
+              <p class="font-bold mb-3">Follow us on:</p>
+              <div class="social-buttons">
+                <a href="https://www.instagram.com/gbrc_2026?igsh=bHR2MWFpOGtoeTZh" target="_blank" rel="noopener noreferrer" class="social-btn instagram">Instagram</a>
+                <a href="https://www.linkedin.com/school/indian-institute-of-foreign-trade/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin">LinkedIn</a>
+                <a href="https://www.facebook.com/share/1GmtNZLbWS/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-btn facebook-btn">Facebook</a>
+                <a href="https://x.com/iift_official?s=20" target="_blank" rel="noopener noreferrer" class="social-btn x-btn">X (Twitter)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container text-center">
+          <p class="mb-2">&copy; 2026 Indian Institute of Foreign Trade. All rights reserved.</p>
+          <p class="footer-sub">Global Business Research Conference (GBRC) 2026</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
